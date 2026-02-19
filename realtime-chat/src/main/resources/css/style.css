@@ -1,0 +1,93 @@
+/* ===== Global Styling ===== */
+body {
+    font-family: Arial, sans-serif;
+    background: #eef1f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* ===== Main Chat Container ===== */
+.chat-container {
+    width: 420px;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* ===== Connection Status ===== */
+.status {
+    font-size: 12px;
+    color: green;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* ===== Chat Messages Box ===== */
+.chat-box {
+    flex: 1;
+    border: 1px solid #ddd;
+    padding: 10px;
+    overflow-y: auto;
+    border-radius: 8px;
+    background: #fafafa;
+}
+
+/* ===== Individual Message ===== */
+.message {
+    margin: 6px 0;
+    padding: 8px;
+    background: #e3f2fd;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+.sender {
+    font-weight: bold;
+}
+
+/* ===== Input Area ===== */
+.input-area {
+    margin-top: 10px;
+    display: flex;
+    gap: 5px;
+}
+
+input {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+#sender {
+    margin-bottom: 8px;
+    width: 100%;
+}
+
+#content {
+    flex: 1;
+}
+
+button {
+    padding: 8px 15px;
+    border: none;
+    background: #3498db;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2980b9;
+}
