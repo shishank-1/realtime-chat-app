@@ -1,0 +1,43 @@
+# 💬 Real-Time Chat Application
+
+A full-stack real-time chat application built using:
+
+- Spring Boot
+- WebSocket (STOMP)
+- Spring Security
+- JPA & Hibernate
+- MySQL
+- HTML, CSS, JavaScript
+
+## 🚀 Features
+
+- Real-time messaging using WebSockets
+- User authentication
+- Messages stored in database
+- Modern chat UI
+- Multi-user support
+
+## 🛠 Tech Stack
+
+Backend:
+- Spring Boot
+- WebSocket
+- Spring Security
+- JPA / Hibernate
+- MySQL
+
+Frontend:
+- HTML
+- CSS
+- JavaScript
+
+## 📦 How to Run
+
+1. Clone the repository
+2. Configure database in `application.properties`
+3. Run Spring Boot application
+4. Open `http://localhost:8080`
+
+## 👨‍💻 Author
+
+Shishank
